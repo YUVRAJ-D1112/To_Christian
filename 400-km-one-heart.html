@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="A little New Year surprise, made especially for Mrunal.">
+  <title>400 KM, One Heart ❤️</title>
+  <style>
+    :root{
+      --bg:#080808;--bg2:#12080d;--red:#dc143c;--deep:#650019;--rose:#ff355e;
+      --text:#f8f0f0;--muted:#b9a9ae;--gold:#c99a91;--line:rgba(255,90,120,.2);
+      --serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      --safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px)
+    }
+    *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--bg)}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);min-height:100vh;overflow-x:hidden}button{font:inherit}button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+    .ambient{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,rgba(101,0,25,.2),transparent 55%),#080808}
+    .ambient:before,.ambient:after{content:"";position:absolute;width:55vw;height:55vw;max-width:650px;max-height:650px;border-radius:50%;filter:blur(85px);opacity:.12;background:#b00032;animation:drift 16s ease-in-out infinite alternate}
+    .ambient:before{top:-28%;left:-20%}.ambient:after{right:-25%;bottom:-30%;animation-delay:-7s}
+    #particles{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+    @keyframes drift{to{transform:translate(15vw,12vh) scale(1.2)}}
+    .music{position:fixed;z-index:20;right:16px;top:calc(12px + var(--safe-top));border:1px solid var(--line);background:rgba(15,9,11,.78);backdrop-filter:blur(12px);color:var(--muted);border-radius:999px;padding:10px 14px;min-height:44px;font-size:12px;letter-spacing:.04em}
+    main{position:relative;z-index:1}.scene{display:none;min-height:100svh;padding:calc(76px + var(--safe-top)) 22px calc(42px + var(--safe-bottom));align-items:center;justify-content:center;text-align:center;opacity:0;transform:translateY(12px)}.scene.active{display:flex;animation:sceneIn .8s ease forwards}@keyframes sceneIn{to{opacity:1;transform:translateY(0)}}
+    .inner{width:min(100%,760px);margin:auto}.eyebrow{color:var(--gold);font-size:10px;letter-spacing:.28em;text-transform:uppercase;margin:0 0 20px}.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.035em}.hero-lines{min-height:118px;display:grid;place-items:center;margin:0 auto 28px}.hero-line{font:clamp(1.5rem,5vw,2.5rem)/1.35 var(--serif);color:#eee;opacity:0;animation:lineReveal .9s ease forwards}.hero-line:nth-child(2){animation-delay:1.2s}.hero-line:nth-child(3){animation-delay:2.4s}@keyframes lineReveal{to{opacity:1;transform:translateY(0)}}
+    h1{font:clamp(2.5rem,10vw,5.7rem)/.98 var(--serif);letter-spacing:-.055em;margin:18px 0;color:var(--text)}h2{font:clamp(2rem,7vw,3.7rem)/1.08 var(--serif);letter-spacing:-.04em;margin:0 0 16px}h3{font:1.3rem var(--serif);font-weight:400;margin:0 0 10px}.accent{color:var(--rose)}.sub{color:var(--muted);font-size:clamp(.92rem,2.8vw,1.08rem);line-height:1.8;max-width:570px;margin:0 auto}.rule{height:1px;width:54px;background:var(--gold);opacity:.65;margin:25px auto}.primary,.secondary{min-height:50px;padding:0 23px;border-radius:999px;cursor:pointer;transition:transform .25s,background .25s,border-color .25s;color:var(--text);letter-spacing:.02em}.primary{border:1px solid rgba(255,90,120,.65);background:linear-gradient(120deg,#8d092b,#d41443);box-shadow:0 8px 32px rgba(220,20,60,.18)}.secondary{border:1px solid var(--line);background:rgba(255,255,255,.035)}.primary:hover,.secondary:hover{transform:translateY(-2px)}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}.small-note{font-size:11px;color:#87777d;margin-top:18px;letter-spacing:.04em}
+    .year-mark{font:clamp(4rem,20vw,9rem)/.85 var(--serif);letter-spacing:-.08em;color:transparent;-webkit-text-stroke:1px rgba(255,90,120,.65);text-shadow:0 0 50px rgba(220,20,60,.16);margin:28px 0 20px}
+    /* envelope */
+    .envelope-wrap{perspective:1000px;margin:30px auto 20px;width:min(82vw,360px);height:220px;position:relative;cursor:pointer;outline:none}.envelope{position:absolute;inset:30px 0 0;background:linear-gradient(145deg,#260914,#10070b);border:1px solid rgba(201,154,145,.45);border-radius:5px;box-shadow:0 22px 70px rgba(0,0,0,.5);overflow:visible}.env-pocket{position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,rgba(101,0,25,.8) 50%),linear-gradient(215deg,transparent 49%,#3a0b1b 50%);clip-path:polygon(0 0,100% 0,100% 100%,0 100%);border-radius:4px}.env-flap{position:absolute;z-index:3;left:0;right:0;top:0;height:112px;background:linear-gradient(145deg,#64132b,#260914);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s cubic-bezier(.2,.7,.2,1);border-top:1px solid #9c4359}.seal{position:absolute;z-index:4;left:50%;top:94px;transform:translate(-50%,-50%);width:35px;height:35px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff718c,#8b0b2d 70%);display:grid;place-items:center;font-size:14px;box-shadow:0 0 22px #a10d35;transition:opacity .3s}.letter-peek{position:absolute;z-index:2;left:8%;right:8%;bottom:12px;height:150px;background:#eadbd6;color:#32151d;padding:18px 15px;font:16px var(--serif);transition:transform .9s cubic-bezier(.2,.7,.2,1);box-shadow:0 0 30px #0005}.envelope-wrap.open .env-flap{transform:rotateX(180deg);z-index:1}.envelope-wrap.open .letter-peek{transform:translateY(-105px)}.envelope-wrap.open .seal{opacity:0}
+    .letter{max-width:620px;text-align:left;margin:26px auto 0;padding:clamp(23px,5vw,48px);background:linear-gradient(145deg,#f0e4df,#dfc9c3);color:#2b171b;border-radius:3px;box-shadow:0 25px 80px #0008;position:relative}.letter:before{content:"";position:absolute;inset:10px;border:1px solid rgba(95,35,48,.18);pointer-events:none}.letter-top{font:11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#8d5360;margin-bottom:22px}.letter-text{font:clamp(1rem,2.8vw,1.12rem)/1.75 var(--serif);white-space:pre-wrap;min-height:220px}.letter-sign{font:italic 1rem var(--serif);margin-top:22px;color:#804052}.letter-controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+    /* distance */
+    .distance-stage{margin:45px auto 24px;max-width:650px;position:relative;height:155px;display:flex;align-items:center;justify-content:space-between;padding:0 8px}.route-line{position:absolute;left:12%;right:12%;top:50%;height:1px;background:linear-gradient(90deg,transparent,var(--rose),var(--gold),var(--rose),transparent);box-shadow:0 0 14px var(--red)}.route-line:after{content:"";position:absolute;inset:-3px 0;background:radial-gradient(circle,var(--rose) 1px,transparent 2px);background-size:13px 7px;animation:travel 2s linear infinite}@keyframes travel{to{background-position:13px 0}}.point{z-index:2;width:104px}.orb{width:15px;height:15px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 7px #dc143c20,0 0 25px var(--rose);margin:0 auto 16px}.point:last-child .orb{background:var(--gold);box-shadow:0 0 0 7px #c99a9120,0 0 25px var(--gold)}.point strong{display:block;font:1rem var(--serif)}.point span{font-size:10px;color:var(--muted);display:block;margin-top:5px}.distance-number{font:clamp(2.5rem,9vw,4.6rem) var(--serif);letter-spacing:-.04em;color:var(--rose);text-shadow:0 0 28px #dc143c55;margin:14px 0}
+    /* cards */
+    .reason-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:32px auto 0}.reason-card{min-height:190px;perspective:900px;cursor:pointer;text-align:left;background:none;border:0;padding:0;color:inherit}.card-inner{display:block;height:100%;min-height:190px;position:relative;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.7,.2,1)}.reason-card.flipped .card-inner{transform:rotateY(180deg)}.card-face{position:absolute;inset:0;backface-visibility:hidden;border:1px solid rgba(255,90,120,.24);border-radius:12px;background:linear-gradient(145deg,rgba(42,12,22,.92),rgba(13,9,11,.96));display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;box-shadow:0 12px 32px #0003}.card-back{transform:rotateY(180deg);align-items:flex-start;text-align:left;background:linear-gradient(145deg,#2b0c18,#10090c)}.card-num{font:2rem var(--serif);color:var(--gold);opacity:.85}.card-title{font:1rem var(--serif);margin-top:12px}.card-hint{font-size:9px;color:#9e858d;margin-top:13px;letter-spacing:.12em;text-transform:uppercase}.card-back-title{color:var(--rose);font:1.1rem var(--serif);margin-bottom:10px}.card-back-message{font-size:12px;line-height:1.65;color:#d5c5ca}
+    /* memories */
+    .memory-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:32px auto}.memory{border:1px solid var(--line);border-radius:12px;padding:18px 12px;min-height:150px;background:linear-gradient(155deg,rgba(42,12,22,.7),rgba(12,9,10,.85));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}.memory-art{height:48px;width:58px;position:relative;display:grid;place-items:center;color:var(--gold);font-size:30px}.memory p{font:14px/1.4 var(--serif);margin:0;color:#e9dfe1}
+    .final-heart{width:120px;height:120px;margin:32px auto;position:relative;display:grid;place-items:center;filter:drop-shadow(0 0 28px rgba(220,20,60,.55));animation:heartbeat 2.2s ease-in-out infinite}.final-heart:before{content:'♥';font-size:112px;line-height:1;color:var(--red);text-shadow:0 0 35px #dc143c88}.final-heart:after{content:'';position:absolute;inset:15px;border:1px solid #ff9aad66;border-radius:50%;animation:ring 2.8s ease-out infinite}@keyframes heartbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}@keyframes ring{to{transform:scale(1.7);opacity:0}}
+    .final-lines{font:clamp(1.25rem,4vw,2rem)/1.55 var(--serif);color:#e9dfe1}.final-lines p{margin:8px 0;opacity:0;animation:fadeUp .8s ease forwards}.final-lines p:nth-child(2){animation-delay:1s}.final-lines p:nth-child(3){animation-delay:2s}.final-lines p:nth-child(4){animation-delay:3s}@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}.signature{color:var(--gold);font:italic 1rem var(--serif);margin-top:28px}.progress{position:fixed;z-index:15;bottom:calc(13px + var(--safe-bottom));left:50%;transform:translateX(-50%);display:flex;gap:7px;padding:9px 12px;border:1px solid #ffffff12;border-radius:30px;background:#0c080bd9;backdrop-filter:blur(10px)}.dot{width:5px;height:5px;border-radius:50%;background:#58434a;transition:all .3s}.dot.current{width:19px;border-radius:5px;background:var(--rose)}.hidden{display:none!important}
+    @media(max-width:680px){.scene{padding-left:19px;padding-right:19px}.reason-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px}.reason-card:last-child{grid-column:1/-1;max-width:calc(50% - 6px);width:100%;justify-self:center}.memory-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px}.memory:last-child{grid-column:1/-1;min-height:120px}.distance-stage{padding:0}.point{width:90px}.point strong{font-size:.9rem}.letter-text{min-height:360px}.music{right:10px;top:calc(9px + var(--safe-top));padding:9px 12px}}
+    @media(max-width:360px){.reason-grid{gap:8px}.card-face{padding:11px}.card-back p{font-size:11px}.memory{padding:13px 8px}.distance-stage{height:140px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><canvas id="particles"></canvas></div>
+  <button class="music" id="musicToggle" type="button" aria-pressed="false" aria-label="Toggle background music">♫ Music off</button>
+  <audio id="bgMusic" loop preload="none"><source src="music.mp3" type="audio/mpeg"></audio>
+  <main>
+    <section class="scene active" id="scene-1" aria-labelledby="opening-title">
+      <div class="inner">
+        <p class="eyebrow">A small New Year surprise</p>
+        <div class="hero-lines" aria-hidden="true"><div class="hero-line">A new year...</div><div class="hero-line">A little surprise...</div><div class="hero-line">Just for you.</div></div>
+        <h1 id="opening-title">Hey, <span class="accent" data-nick>Christian</span>. <span class="accent">♥</span></h1>
+        <div class="year-mark" data-year>2027</div>
+        <p class="sub">Wishing you a happy year, plenty of good moments, and lots of reasons to smile.</p>
+        <div class="actions"><button class="primary" data-next>Open Your Surprise <span aria-hidden="true">♥</span></button></div>
+        <p class="small-note">A little something from me to you.</p>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-2" aria-labelledby="gift-title">
+      <div class="inner">
+        <p class="eyebrow">Scene 02 · A little gift</p><h2 id="gift-title">Something <span class="accent">for you.</span></h2>
+        <p class="sub">Open it. I left you a little note.</p>
+        <button class="envelope-wrap" id="envelope" type="button" aria-label="Open the envelope" aria-expanded="false">
+          <span class="envelope"><span class="letter-peek">To Christian,<br><br>A little New Year note...</span><span class="env-pocket"></span><span class="env-flap"></span><span class="seal">♥</span></span>
+        </button>
+        <p class="sub" id="envelopeHint">Tap the envelope to open it.</p>
+        <div class="actions"><button class="primary hidden" id="readLetter">Read My Letter</button></div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-3" aria-labelledby="letter-title">
+      <div class="inner">
+        <p class="eyebrow">Scene 03 · A note for you</p><h2 id="letter-title">Just a few <span class="accent">words.</span></h2>
+        <article class="letter"><div class="letter-top">A New Year Note · <span data-year>2027</span></div><div class="letter-text" id="letterText" aria-live="polite"></div><div class="letter-sign" id="letterSign"></div></article>
+        <div class="letter-controls"><button class="secondary" id="skipTyping">Show full letter</button><button class="primary hidden" id="afterLetter">Continue</button></div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-4" aria-labelledby="distance-title">
+      <div class="inner">
+        <p class="eyebrow">Scene 04 · 400 kilometres</p><h2 id="distance-title">A bit of distance, <span class="accent">still connected.</span></h2>
+        <div class="distance-number" data-distance>400 KM APART</div>
+        <div class="distance-stage" aria-label="An illustration connecting two places">
+          <div class="route-line"></div><div class="point"><div class="orb"></div><strong data-myname>Yuvraj</strong><span data-mystate>Your place</span></div>
+          <div class="point"><div class="orb"></div><strong data-hername>Mrunal</strong><span data-herstate>Her place</span></div>
+        </div>
+        <p class="sub">Gujarat to Maharashtra. Not exactly next door.</p><div class="rule"></div>
+        <p class="sub">The distance is real, but so are the conversations and little moments we share.</p>
+        <div class="actions"><button class="primary" data-next>Keep going</button></div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-5" aria-labelledby="reasons-title">
+      <div class="inner">
+        <p class="eyebrow">Scene 05 · A few things</p><h2 id="reasons-title">Things I <span class="accent">like about you.</span></h2><p class="sub">Tap each card. There's a small message inside.</p>
+        <div class="reason-grid" id="reasonGrid"></div>
+        <div class="actions"><button class="primary" data-next>One more little thing</button></div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-6" aria-labelledby="memories-title">
+      <div class="inner">
+        <p class="eyebrow">Scene 06 · Maybe someday</p><h2 id="memories-title">Things we could <span class="accent">do together.</span></h2>
+        <p class="sub">Nothing fancy. Just a few things I'd enjoy doing with you.</p>
+        <div class="memory-grid">
+          <div class="memory"><div class="memory-art" aria-hidden="true">☼</div><p>Watching a beautiful sunset together</p></div>
+          <div class="memory"><div class="memory-art" aria-hidden="true">⌁</div><p>Going on a long drive</p></div>
+          <div class="memory"><div class="memory-art" aria-hidden="true">▧</div><p>Taking photos and collecting memories</p></div>
+          <div class="memory"><div class="memory-art" aria-hidden="true">☾</div><p>Long conversations without watching the clock</p></div>
+          <div class="memory"><div class="memory-art" aria-hidden="true">♡</div><p>Finally meeting and enjoying the little moments</p></div>
+        </div>
+        <p class="sub">Until then, we can keep getting to know each other from here.</p>
+        <div class="actions"><button class="primary" data-next>One last thing</button></div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-7" aria-labelledby="final-title">
+      <div class="inner">
+        <p class="eyebrow">Scene 07 · One last wish</p><div class="final-heart" aria-hidden="true"></div>
+        <div class="final-lines"><p>Here's to a fresh start.</p><p>More laughs and random conversations.</p><p>And hopefully, some memories in person too.</p><p>One day at a time. ❤️</p></div>
+        <div class="rule"></div>
+        <h2 id="final-title">I'm glad I got to know you, <span class="accent" data-nick>Christian</span>.</h2>
+        <p class="sub">Hope <span data-year>2027</span> treats you well, <span data-hername>Mrunal</span>.</p>
+        <div class="year-mark" style="font-size:clamp(2.8rem,12vw,5rem)">400 KM, ONE HEART <span class="accent">♥</span></div>
+        <p class="signature">A little New Year surprise from<br><span data-myname>Yuvraj</span></p>
+        <div class="actions"><button class="primary" id="restart">Experience It Again ♥</button></div>
+        <p class="small-note">Happy New Year, <span data-nick>Christian</span>.</p>
+      </div>
+    </section>
+  </main>
+  <nav class="progress" aria-label="Experience progress" id="progress"><span class="dot current"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></nav>
+
+  <script>
+    /* =========================================================
+       PERSONALIZATION: edit the values in this CONFIG object.
+       Keep the quotation marks and commas in place.
+       ========================================================= */
+    const CONFIG = {
+      herName: "Mrunal",
+      nickname: "Christian",
+      myName: "Yuvraj",
+      distance: "400 KM",
+      myState: "Gujarat",
+      herState: "Maharashtra",
+      myCity: "",       // Optional. Leave blank to show the state only.
+      herCity: "",      // Optional. Leave blank to show the state only.
+      newYear: "2027",
+      musicFile: "music.mp3", // Put your own permitted MP3 beside index.html.
+      letter: `Hey Christian,\n\nJust wanted to start the year by doing something a little different for you.\n\nI'm glad we're getting to know each other. Even with 400 km between us, I hope we keep sharing laughs, random conversations, and good memories.\n\nWishing you a year full of happiness, peace, and success. Hope this little surprise makes you smile.\n\nHappy New Year, Christian. ❤️`,
+      letterSignature: "With genuine affection.",
+      reasons: [
+        { title: "Your Smile", message: "I like how your smile can brighten a moment." },
+        { title: "Little Things", message: "It's the small things about you that I notice and appreciate." },
+        { title: "Our Chats", message: "I enjoy our conversations, even the random ones." },
+        { title: "Getting To Know You", message: "I'm looking forward to knowing you better." },
+        { title: "Your Happiness", message: "I hope this year gives you plenty of reasons to be happy." }
+      ]
+    };
+
+    const $ = (s, root=document) => root.querySelector(s);
+    const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+    let currentScene = 1;
+    let typingTimer = null;
+    let typingIndex = 0;
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function applyConfig(){
+      $$('[data-nick]').forEach(el=>el.textContent=CONFIG.nickname);
+      $$('[data-hername]').forEach(el=>el.textContent=CONFIG.herName);
+      $$('[data-myname]').forEach(el=>el.textContent=CONFIG.myName);
+      $$('[data-year]').forEach(el=>el.textContent=CONFIG.newYear);
+      $$('[data-distance]').forEach(el=>el.textContent=`${CONFIG.distance} APART`);
+      $('[data-mystate]').textContent=CONFIG.myCity ? `${CONFIG.myCity}, ${CONFIG.myState}` : CONFIG.myState;
+      $('[data-herstate]').textContent=CONFIG.herCity ? `${CONFIG.herCity}, ${CONFIG.herState}` : CONFIG.herState;
+      $('#letterSign').textContent=CONFIG.letterSignature;
+      const audio=$('#bgMusic'); audio.src=CONFIG.musicFile;
+    }
+    function showScene(number){
+      clearInterval(typingTimer);
+      $$('.scene').forEach((scene,i)=>{scene.classList.toggle('active',i===number-1);scene.setAttribute('aria-hidden',i!==number-1)});
+      $$('.dot').forEach((dot,i)=>dot.classList.toggle('current',i===number-1));
+      currentScene=number;
+      window.scrollTo({top:0,behavior:reducedMotion?'auto':'smooth'});
+      if(number===3) startTyping();
+      if(number===7) launchFinalParticles();
+    }
+    $$('[data-next]').forEach(button=>button.addEventListener('click',()=>showScene(Math.min(7,currentScene+1))));
+    $('#envelope').addEventListener('click',()=>{
+      const opened=$('#envelope').classList.toggle('open');
+      $('#envelope').setAttribute('aria-expanded',String(opened));
+      $('#envelopeHint').textContent=opened?'There you go.':'Tap the envelope to open it.';
+      $('#readLetter').classList.toggle('hidden',!opened);
+    });
+    $('#readLetter').addEventListener('click',()=>showScene(3));
+
+    function finishTyping(){
+      clearInterval(typingTimer);$('#letterText').textContent=CONFIG.letter;
+      $('#skipTyping').classList.add('hidden');$('#afterLetter').classList.remove('hidden');
+    }
+    function startTyping(){
+      const target=$('#letterText');target.textContent='';typingIndex=0;
+      $('#skipTyping').classList.remove('hidden');$('#afterLetter').classList.add('hidden');
+      if(reducedMotion){finishTyping();return;}
+      const text=CONFIG.letter;typingTimer=setInterval(()=>{
+        typingIndex+=2;target.textContent=text.slice(0,typingIndex);
+        if(typingIndex>=text.length)finishTyping();
+      },17);
+    }
+    $('#skipTyping').addEventListener('click',finishTyping);
+    $('#afterLetter').addEventListener('click',()=>showScene(4));
+
+    function buildReasonCards(){
+      const grid=$('#reasonGrid');grid.innerHTML='';
+      CONFIG.reasons.forEach((reason,i)=>{
+        const card=document.createElement('button');card.type='button';card.className='reason-card';card.setAttribute('aria-pressed','false');
+        card.setAttribute('aria-label', `Open note ${i+1}`);
+        const inner=document.createElement('span');inner.className='card-inner';
+        const front=document.createElement('span');front.className='card-face';
+        front.innerHTML=`<span class="card-num">0${i+1}</span><span class="card-title">A little thing</span><span class="card-hint">Tap to read</span>`;
+        const back=document.createElement('span');back.className='card-face card-back';
+        const heading=document.createElement('span');heading.className='card-back-title';heading.textContent=reason.title;
+        const message=document.createElement('span');message.className='card-back-message';message.textContent=reason.message;
+        back.append(heading,message);inner.append(front,back);card.append(inner);
+        card.addEventListener('click',()=>{const flipped=card.classList.toggle('flipped');card.setAttribute('aria-pressed',String(flipped));card.setAttribute('aria-label',flipped?`Close note ${i+1}`:`Open note ${i+1}`);});
+        grid.append(card);
+      });
+    }
+    $('#restart').addEventListener('click',()=>{
+      $$('.reason-card').forEach(card=>{card.classList.remove('flipped');card.setAttribute('aria-pressed','false')});
+      $('#envelope').classList.remove('open');$('#envelope').setAttribute('aria-expanded','false');$('#readLetter').classList.add('hidden');
+      $('#envelopeHint').textContent='Tap the envelope to open it.';$('#letterText').textContent='';
+      showScene(1);
+    });
+
+    // Optional music. Playback is attempted only after an explicit tap.
+    const audio=$('#bgMusic'),musicButton=$('#musicToggle');
+    musicButton.addEventListener('click',async()=>{
+      if(audio.paused){try{await audio.play();musicButton.textContent='♫ Music on';musicButton.setAttribute('aria-pressed','true');}
+        catch(err){musicButton.textContent='♫ Add music.mp3';musicButton.setAttribute('aria-pressed','false');}}
+      else{audio.pause();musicButton.textContent='♫ Music off';musicButton.setAttribute('aria-pressed','false');}
+    });
+    audio.addEventListener('error',()=>{if(!audio.paused){musicButton.textContent='♫ Music unavailable';musicButton.setAttribute('aria-pressed','false');}});
+
+    // Lightweight ambient particles, disabled when reduced motion is requested.
+    const canvas=$('#particles'),ctx=canvas.getContext('2d');let particles=[],raf=0;
+    function resizeCanvas(){const dpr=Math.min(window.devicePixelRatio||1,1.5);canvas.width=Math.floor(innerWidth*dpr);canvas.height=Math.floor(innerHeight*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);}
+    function seedParticles(){particles=Array.from({length:Math.min(42,Math.floor(innerWidth/10))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:.5+Math.random()*1.5,a:.12+Math.random()*.35,s:.08+Math.random()*.22}));}
+    function drawParticles(){ctx.clearRect(0,0,innerWidth,innerHeight);particles.forEach(p=>{p.y-=p.s;if(p.y<-5){p.y=innerHeight+5;p.x=Math.random()*innerWidth;}ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(255,90,120,${p.a})`;ctx.fill();});raf=requestAnimationFrame(drawParticles);}
+    function launchFinalParticles(){if(reducedMotion||raf)return;drawParticles();}
+    if(!reducedMotion){resizeCanvas();seedParticles();drawParticles();window.addEventListener('resize',()=>{resizeCanvas();seedParticles()},{passive:true});}
+    applyConfig();buildReasonCards();
+  </script>
+</body>
+</html>
